@@ -111,7 +111,6 @@ PMFBY-Farmers-Insurance-SQL-Analysis/
 ├── queries.sql
 ├── schema.png
 ├── queries.png
-├── Video.mp4
 └── README.md
 ```
 
